@@ -24,7 +24,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
  A) Prodej **bez akontace** (ID prodejny **024242**)
 
-  > ***username: 024242tech, password: 024242tech***
+  > ***username: 034342tech, password: 034342tech***
 
   > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget")
   > - CZ: `calculator_test_key`
@@ -36,7 +36,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
  B) Prodej **s akontací** (ID prodejny **024243**)
 
-  > ***username: 024243tech, password: 024243tech***
+  > ***username: 034342tech, password: 034342tech***
 
   > ***apiKey*** pro kalkulačku splátek ve variantě [javascriptový widget](https://github.com/homecreditcz/widget-calculator "Kalkulačka splátek - varianta javascriptový widget") 
   > - CZ: `calculator_test_key_dp`
