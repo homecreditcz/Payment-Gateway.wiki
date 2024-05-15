@@ -88,7 +88,7 @@ Vzorová URI k přesměrování může vypadat např.
 
 o   Ještě před samotnou implementací lze chování rozhraní poměrně jednoduše zkoušet pomocí aplikace [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop), která se instaluje ve formě plug-inu do prohlížeče Chrome
 
-o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzkoušet, naleznete na konci tohoto dokumentu (případně v [TD](https://csoneclicknewfuture.docs.apiary.io) – u těch je ale potřeba použít relevantní data)
+o   Úplné vzorové requesty, které lze právě pomocí aplikace Postman vyzkoušet, naleznete na konci tohoto dokumentu (případně v [TD](https://csfinancingv2.docs.apiary.io/#) – u těch je ale potřeba použít relevantní data)
 
 o   Podkladová data pro vzorové requesty lze společně s jednoduchým návodem nalézt také [zde](https://github.com/homecreditcz/oneclick-api/tree/master/create-application-test "Create application - vzorové requesty")
 
