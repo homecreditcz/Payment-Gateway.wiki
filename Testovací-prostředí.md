@@ -22,7 +22,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
 
 ### Dostupné varianty entity konzumenta API na testovacím prostředí:
 
- A) Prodej **bez akontace** (ID prodejny **024242**)
+ A) Prodej **bez akontace** (ID prodejny **034342**)
 
   > ***username: 034342tech, password: 034342tech***
 
@@ -34,7 +34,7 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
   > - CZ: `!;8ez62oe{*,_`
   > - SK: `%j:o)t:y/8)`
 
- B) Prodej **s akontací** (ID prodejny **024243**)
+ B) Prodej **s akontací** (ID prodejny **034343**)
 
   > ***username: 034342tech, password: 034342tech***
 
