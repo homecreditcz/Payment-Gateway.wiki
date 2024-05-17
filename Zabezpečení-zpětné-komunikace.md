@@ -6,7 +6,7 @@ Obsah notifikací zasílaných partnerskému e-shopu je chráněn proti změně 
 
 ### Jak to konkrétně funguje 
 
-Šifrují se tyto atributy: číslo žádosti (`applicationId`), stav žádosti (`stateReason`),číslo objednávky (`orderNumber`), stav objednávky (`status`) a akontace (downpayment)  . Všechny atributy se sestaví do řetězce `#orderNumber:#stateReason` (parametry jsou odděleny dvojtečkou). Řetězec je následně zašifrován hašovací funkcí HMAC za použití algoritmu SHA512 a `tajného klíče` a v této podobě přiřazen do těla zprávy jako atribut `checkSum`
+Šifrují se tyto atributy: číslo žádosti (`applicationId`), stav žádosti (`stateReason`),číslo objednávky (`orderNumber`), stav objednávky (`status`) a akontace (downpayment)  . Všechny atributy se sestaví do řetězce `‘#applicationId:#applicationStatus:#orderNumber:#orderStatus:#downPayment‘` (parametry jsou odděleny dvojtečkou). Řetězec je následně zašifrován hašovací funkcí HMAC za použití algoritmu SHA512 a `tajného klíče` a v této podobě přiřazen do těla zprávy jako atribut `checkSum`
 
 > Aktuálně platný ***tajný klíč*** na testovacím prostředí pro danou testovací prodejnu naleznete [zde](https://github.com/homecreditcz/Payment-Gateway/wiki/Testovac%C3%AD-prost%C5%99ed%C3%AD)
 
