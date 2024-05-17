@@ -6,17 +6,17 @@ Obsah notifikací zasílaných partnerskému e-shopu je chráněn proti změně 
 
 ### Jak to konkrétně funguje 
 
-Šifrují se tyto dva atrbuty: číslo objednávky (`orderNumber`) a stav žádosti (`stateReason`). Oba atributy se sestaví do řetězce `#orderNumber:#stateReason` (parametry jsou odděleny dvojtečkou). Řetězec je následně zašifrován hašovací funkcí HMAC za použití algoritmu SHA512 a `tajného klíče` a v této podobě přiřazen do těla zprávy jako atribut `checkSum`
+Šifrují se tyto atributy: číslo žádosti (`applicationId`), stav žádosti (`stateReason`),číslo objednávky (`orderNumber`), stav objednávky (`status`) a akontace (downpayment)  . Všechny atributy se sestaví do řetězce `#orderNumber:#stateReason` (parametry jsou odděleny dvojtečkou). Řetězec je následně zašifrován hašovací funkcí HMAC za použití algoritmu SHA512 a `tajného klíče` a v této podobě přiřazen do těla zprávy jako atribut `checkSum`
 
 > Aktuálně platný ***tajný klíč*** na testovacím prostředí pro danou testovací prodejnu naleznete [zde](https://github.com/homecreditcz/Payment-Gateway/wiki/Testovac%C3%AD-prost%C5%99ed%C3%AD)
 
 > ***Tajný klíč*** pro produkční prostředí byste měli obdržet od zodpovědné osoby z HC na jedné z úvodních schůzek na téma integrace naší platební metody.
 
 ### Příklad 
-- podepsaná žádost s objednávkou číslo: `018884`
+- podepsaná žádost deb97dbd-cd18-4648-bc9d-f5d74f1d0776 s objednávkou číslo: `018884`
 - tajný klíč: `n#z?9:;a%&(\*er2`  
-- řetězec pro zahashování bude následující: `018884:PROCESSING_SIGNED`
-- výsledný kontrolní součet pak bude: `f61c69a259b702d564b2032e554984dec3b713ff7bdde17fcb727d403ea0d730816f46ad2bbc06a1914225d5dfba0396927dbf1b0698081814877b5486950a15`
+- řetězec pro zahashování bude následující: `deb97dbd-cd18-4648-bc9d-f5d74f1d0776:CONFIRMED:018884:TO_SHIP:0`
+- výsledný kontrolní součet pak bude: `03c29883c8e2b1b4333296c0ac06e970764dc45b127cbf95ee4bc8fce9e889816dded42dd7da8404fa11bf44528596cea0e692eec35539f64cf535303c6536bb`
 
 ## Zabezpečení informací předávaných při přesměrování klienta zpět na partnerské stránky
 
