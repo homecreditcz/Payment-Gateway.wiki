@@ -16,9 +16,9 @@ Prostředí, na kterém jsou k dispozici data podobná produkčním a na kterém
   * CZ: https://apicz-test.homecredit.cz/verdun-train/authentication/v1/partner
   * SK: https://apisk-test.homecredit.sk/verdun-train/authentication/v1/partner
 
-- Zda je testovací prostředí funkční (a není na něm např. technická odstávka) lze zjistit pomocí health check endpointu (viz [TD](https://csoneclicknew.docs.apiary.io/#reference/health-check/api-health-check/api-health-chceck))
-  * CZ: https://apicz-test.homecredit.cz/verdun-train/financing/v1/health
-  * SK: https://apisk-test.homecredit.sk/verdun-train/financing/v1/health
+- Zda je testovací prostředí funkční (a není na něm např. technická odstávka) lze zjistit pomocí health check endpointu (viz [TD](https://csfinancingv2.docs.apiary.io/#reference/health-check))
+  * CZ: https://apicz-test.homecredit.cz/verdun-train/financing/v3/health
+  * SK: https://apisk-test.homecredit.sk/verdun-train/financing/v3/health
 
 ### Dostupné varianty entity konzumenta API na testovacím prostředí:
 
