@@ -35,9 +35,9 @@ Body: { "username": "testovaciusername",  "password": "test" }
 ## Create application
 
 * CZ
-  * https://apicz-test.homecredit.cz/verdun-train/financing/v1/applications 
+  * https://apicz-test.homecredit.cz/verdun-train/financing/v3/applications 
 * SK
-  * https://apisk-test.homecredit.sk/verdun-train/financing/v1/applications
+  * https://apisk-test.homecredit.sk/verdun-train/financing/v3/applications
 
 ### Request POST
 
