@@ -49,104 +49,66 @@ Header:
 
 ```javascript
 Body: {
-    "customer": {
-    "firstName": "Tom",
-    "lastName": "Best",
-    "email": "jan.urban@homecredit.cz",
-    "phone": "+420795787720",
-    "addresses": [
-                      {
-                        "country": "CZ",
-                        "city": "Brno",
-                        "streetAddress": "Holandská",
-                        "streetNumber": "10",
-                        "zip": "60500",
-                        "addressType": "PERMANENT"
-                      }
-                   ],
-                    "tin": "12333321",
-        "vatin": "CZ8402154456"
+  "customer": {
+    "type": "PERSON",
+    "person": {
+      "contacts": [
+        {
+          "contactType": "EMAIL",
+          "email": {
+            "value": "example@centrum.cz"
+          }
+        }
+      ]
+    }
   },
-  "order": {
-    "number": "578234700523",
-  "variableSymbols": [
-                "989595949"
-            ],
-
-    
-    "totalPrice": {
-      "amount": 5200000,
-      "currency": "CZK"
-    },
-    "totalVat": [
-      {
-        "amount": 210000,
-        "currency": "CZK",
-        "vatRate": 21
-      }
-    ],
-    "addresses": [
-      {
-        "country": "CZ",
-        "city": "Brno",
-        "streetAddress": "Holandská",
-        "streetNumber": "22",
-        "zip": "60500",
-        "addressType": "DELIVERY"
-      }
-    ],
-    
-   
-    "items": [
-      {
-                "code": "97878",
-                "ean": "9999545",
-        "name": "iPhone 6s 32GB SpaceGray",
-        "quantity": 1,
-        "unitPrice": {
-          "amount": 999500,
-          "currency": "CZK"
-        },
-        "unitVat": {
-          "amount": 210000,
-          "currency": "CZK",
-          "vatRate": 21
-        },
-        "totalPrice": {
-          "amount": 999500,
-          "currency": "CZK"
-        },
-        "totalVat": {
-          "amount": 210000,
-          "currency": "CZK",
-          "vatRate": 21
-        },
-        "productUrl": "https://www.example.com?itemId=10"
-       
-
-      }
-    ]
+  "financedSubject": {
+    "type": "ORDER",
+    "order": {
+      "number": "123",
+      "specificSymbol": "123456,
+      "variableSymbol": "123456",
+      "totalPrice": {
+        "value": 100000,
+        "currency": "CZK"
+      },
+      "type": "BROKERED",
+      "brokered": {
+        "merchantOrders": [
+          {
+            "name": "www.homecredit.cz",
+            "url": "https://www.homecredit.cz",
+            "reservationDate": "2024-05-15T22:02:45+02:00",
+            "businessIdentificationNumber": "70763305",
+            "totalPrice": {
+              "value": 100000,
+              "currency": "CZK"
+            }
+          }
+        ]
+      },
+      "financings": [
+        {
+          "type": "INSTALLMENT",
+          "installment": {},
+          "amount": {
+            "value": 100000,
+            "currency": "CZK"
+          }
+        }
+      ]
+    }
   },
-  "type": "INSTALLMENT",
-  "settingsInstallment": {
-    "preferredMonths": 10,
-     "preferredInstallment": {
-      "amount": 0,
-      "currency": "CZK"
-    },
-    "preferredDownPayment": {
-      "amount": 0,
-      "currency": "CZK"
-    },
-    "productCode": "",
-    "productSetCode": "MIXHCONL"
-  },
-  "sentDate": "2017-01-10",
-  "agreementPersonalDataProcessing": true,
+  "originationContext": {
+    "channel": {
+      "type": "ONLINE",
+      "online": {
   "merchantUrls": {
     "approvedRedirect": "http://localhost9",
     "rejectedRedirect": "http://localhost",
     "notificationEndpoint": "http://uzjepekne.cz"
+      }
+    }
   }
 }
 ```
@@ -160,94 +122,68 @@ Header:
 ```
 
 ```javascript
-Body: { 
-    "customer": {    
-    "firstName": "Honza",    
-    "lastName": "Bohaty",    
-    "email": "jan.bohaty@homecredit.sk",    
-    "phone": "+421795587720",    
-    "addresses": [                      
-      {                        
-        "country": "SK",                        
-        "city": "Piešťany",                        
-        "streetAddress": "Teplická",                        
-        "streetNumber": "147",                        
-        "zip": "92122",                        
-        "addressType": "PERMANENT"                      
-      }                   
-    ],                    
-    "tin": "12333321",        
-    "vatin": "SK8402154456"
-  },  
-	"order": {    
-    "number": "9786661967",  
-    "variableSymbols": [                
-      "989495949"            
-    ],      
-  	"totalPrice": {      
-      "amount": 240000,      
-      "currency": "EUR"    
-    },    
-    "totalVat": [      
-      {        
-        "amount": 36000,        
-        "currency": "EUR",        
-        "vatRate": 15      
-      }    
-    ],    
-  	"addresses": [      
-      {        
-        "country": "SK",        
-        "city": "Piešťany",        
-        "streetAddress": "Teplická",        
-        "streetNumber": "147",        
-        "zip": "92122",        
-        "addressType": "BILLING"      
-      }    
-    ],       
-    "items": [      
-      {        
-        "code": "97878",        
-        "ean": "9999545",        
-        "name": "iPhone 6s 32GB SpaceGray",        
-        "quantity": 2,        
-        "unitPrice": {          
-          "amount": 120000,          
-          "currency": "EUR"        
-        },        
-        "unitVat": {          
-          "amount": 18000,          
-          "currency": "EUR",          
-          "vatRate": 15        
-        },        
-        "totalPrice": {          
-          "amount": 240000,          
-          "currency": "EUR"        
-        },        
-        "totalVat": {          
-          "amount": 36000,          
-          "currency": "EUR",          
-          "vatRate": 15        
-        },        
-        "productUrl": "https://www.example.com?itemId=10"      
-      }    
-    ]  
-  },  
-  "type": "INSTALLMENT",  
-  "settingsInstallment": {    
-    "preferredMonths": 24,    
-    "preferredDownPayment": {      
-      "amount": 50000,      
-      "currency": "CZK"    
-    },    
-    "productCode": "COCONL24",    
-    "productSetCode": "COCHCONL"      
-  },  
-  "sentDate": "2017-01-10",  
-  "merchantUrls": {    
-  "approvedRedirect": "http://localhost9",    
-  "rejectedRedirect": "http://localhost",    
-  "notificationEndpoint": "http://tunotifikovat.sk"  }
+Body: {
+  "customer": {
+    "type": "PERSON",
+    "person": {
+      "contacts": [
+        {
+          "contactType": "EMAIL",
+          "email": {
+            "value": "example@gmail.com"
+          }
+        }
+      ]
+    }
+  },
+  "financedSubject": {
+    "type": "ORDER",
+    "order": {
+      "number": "123",
+      "specificSymbol": "123456,
+      "variableSymbol": "123456",
+      "totalPrice": {
+        "value": 100000,
+        "currency": "EUR"
+      },
+      "type": "BROKERED",
+      "brokered": {
+        "merchantOrders": [
+          {
+            "name": "www.homecredit.sk",
+            "url": "https://www.homecredit.sk",
+            "reservationDate": "2024-05-15T22:02:45+02:00",
+            "businessIdentificationNumber": "70763305",
+            "totalPrice": {
+              "value": 100000,
+              "currency": "EUR"
+            }
+          }
+        ]
+      },
+      "financings": [
+        {
+          "type": "INSTALLMENT",
+          "installment": {},
+          "amount": {
+            "value": 100000,
+            "currency": "EUR"
+          }
+        }
+      ]
+    }
+  },
+  "originationContext": {
+    "channel": {
+      "type": "ONLINE",
+      "online": {
+  "merchantUrls": {
+    "approvedRedirect": "http://localhost9",
+    "rejectedRedirect": "http://localhost",
+    "notificationEndpoint": "http://uzjepekne.sk"
+      }
+    }
+  }
 }
 ```
 
